@@ -1,0 +1,54 @@
+{
+  "model": {
+    "svm": "SVC(C=10)",
+    "knn": "KNeighborsClassifier(weights='distance')"
+  },
+  "fold": "GroupKFold 5, by grup klaster, identik antar kondisi & model",
+  "fitur": "GLCM (18 kolom) + LBP (10 kolom), gabungan in-memory",
+  "rekap": [
+    {
+      "model": "svm",
+      "kondisi": "K0",
+      "akurasi": 0.7804,
+      "macro_f1": 0.7797
+    },
+    {
+      "model": "svm",
+      "kondisi": "K1",
+      "akurasi": 0.7404,
+      "macro_f1": 0.737
+    },
+    {
+      "model": "knn",
+      "kondisi": "K0",
+      "akurasi": 0.7414,
+      "macro_f1": 0.7392
+    },
+    {
+      "model": "knn",
+      "kondisi": "K1",
+      "akurasi": 0.6762,
+      "macro_f1": 0.6704
+    }
+  ],
+  "mcnemar": [
+    {
+      "model": "svm",
+      "b0_b1": 2672,
+      "b0_saja": 488,
+      "b1_saja": 326,
+      "statistic": 31.84,
+      "p": 1.670666378905184e-08,
+      "signifikan_005": true
+    },
+    {
+      "model": "knn",
+      "b0_b1": 2353,
+      "b0_saja": 649,
+      "b1_saja": 385,
+      "statistic": 66.89,
+      "p": 2.864207002876379e-16,
+      "signifikan_005": true
+    }
+  ]
+}

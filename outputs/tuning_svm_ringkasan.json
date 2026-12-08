@@ -1,0 +1,25 @@
+{
+  "fitur": "GLCM + LBP, kondisi K0",
+  "split": "GroupKFold 5 by grup klaster",
+  "grid": {
+    "svc__C": [
+      1,
+      10,
+      100
+    ],
+    "svc__gamma": [
+      "scale",
+      0.001,
+      0.01
+    ]
+  },
+  "terbaik": {
+    "C": 100,
+    "gamma": "scale"
+  },
+  "skor_cv": 0.7886,
+  "baseline_C10": {
+    "akurasi_oof": 0.7804,
+    "catatan": "grid val pakai mean test score, bandingkan arah bukan angka persis"
+  }
+}

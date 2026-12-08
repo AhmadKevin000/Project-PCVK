@@ -1,0 +1,34 @@
+{
+  "kondisi": {
+    "K0": "resize 224 + grayscale + CLAHE, fitur seluruh citra (baseline M14)",
+    "K1": "Otsu + komponen terbesar + tutup lubang + krop bbox persegi + resize 224 + grayscale + CLAHE, fitur dengan mask"
+  },
+  "segmentasi": {
+    "metode": "Otsu",
+    "status": {
+      "ok": 4043,
+      "foreground_berlebih": 4,
+      "foreground_sedikit": 2
+    },
+    "proporsi_fg_median": 0.405
+  },
+  "jumlah_citra": 4049,
+  "klasifikasi": {
+    "model": "LogReg + StandardScaler",
+    "split": "GroupKFold 5 fold by grup",
+    "akurasi": {
+      "K0": 0.7315,
+      "K1": 0.6777
+    },
+    "macro_f1": {
+      "K0": 0.7287,
+      "K1": 0.6699
+    }
+  },
+  "mcnemar": {
+    "statistic": 57.57,
+    "p": 0.0,
+    "signifikan_005": true
+  },
+  "fitur_berubah_signifikan_wilcoxon": 28
+}

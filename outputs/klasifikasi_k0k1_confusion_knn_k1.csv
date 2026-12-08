@@ -1,0 +1,6 @@
+,pred_Dyskeratotic,pred_Koilocytotic,pred_Metaplastic,pred_Parabasal,pred_Superficial-Intermediate
+asli_Dyskeratotic,559,97,75,77,5
+asli_Koilocytotic,104,428,196,30,67
+asli_Metaplastic,120,179,371,39,84
+asli_Parabasal,68,14,31,651,23
+asli_Superficial-Intermediate,0,19,45,38,729

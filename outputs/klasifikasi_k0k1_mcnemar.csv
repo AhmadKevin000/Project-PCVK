@@ -1,0 +1,3 @@
+model,b0_b1,b0_saja,b1_saja,statistic,p,signifikan_005
+svm,2672,488,326,31.84,1.670666378905184e-08,True
+knn,2353,649,385,66.89,2.864207002876379e-16,True
