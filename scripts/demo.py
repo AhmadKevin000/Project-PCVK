@@ -29,9 +29,11 @@ MODEL_PATH = AKAR / "outputs" / "model_final.joblib"
 
 def _fitur(abu):
     # Delegasi penuh ke latih_final supaya demo tidak punya salinan logika.
+    # Praproses juga ikut dipakai — fitur harus dihitung dengan distribusi
+    # yang sama seperti saat model dilatih (V1: grayscale + CLAHE).
     sys.path.insert(0, str(AKAR / "scripts"))
-    from latih_final import fitur as f  # noqa: E402
-    return np.array([f(abu)])
+    from latih_final import fitur as f, praproses as pp  # noqa: E402
+    return np.array([f(pp(abu))])
 
 
 def main():
