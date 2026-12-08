@@ -36,7 +36,7 @@ TAHAP = {
                ["scripts", "uji_median_filter.py"], []),
     "tuning": (["outputs/tuning_svm_verifikasi.json"],
                ["scripts", "tuning_svm.py"], []),
-    "final": (["outputs/model_final_meta.json"],
+    "final": (["outputs/model_final_meta.json", "outputs/model_final.joblib"],
               ["scripts", "latih_final.py"], []),
 }
 DEMO = "demo"
