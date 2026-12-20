@@ -1,0 +1,9 @@
+{
+  "model": "SVM RBF C=100 gamma=scale (hasil grid search)",
+  "praproses": "V1: resize 224 + grayscale + CLAHE (tanpa median)",
+  "fitur": "GLCM 3 jarak x 6 properti (18) + LBP uniform P=8 R=1 (10)",
+  "keluaran_fitur": 28,
+  "n_citra": 4049,
+  "akurasi_oof_referensi": 0.7886,
+  "catatan": "akurasi_oof_referensi dari evaluasi out-of-fold, bukan akurasi latih model ini"
+}

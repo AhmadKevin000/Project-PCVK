@@ -1,0 +1,11 @@
+varian,kelas,precision,recall_sensitivitas,specificity
+V1_tanpa_median,Dyskeratotic,0.7351,0.7577,0.9314
+V1_tanpa_median,Koilocytotic,0.7138,0.7103,0.9271
+V1_tanpa_median,Metaplastic,0.7045,0.6734,0.9312
+V1_tanpa_median,Parabasal,0.8282,0.8577,0.9571
+V1_tanpa_median,Superficial-Intermediate,0.9168,0.9013,0.9789
+V2_dengan_median,Dyskeratotic,0.7606,0.7503,0.9407
+V2_dengan_median,Koilocytotic,0.7016,0.6982,0.924
+V2_dengan_median,Metaplastic,0.6692,0.6683,0.9195
+V2_dengan_median,Parabasal,0.8568,0.8666,0.9651
+V2_dengan_median,Superficial-Intermediate,0.8783,0.8857,0.9683

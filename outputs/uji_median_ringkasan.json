@@ -1,0 +1,25 @@
+{
+  "desain": "V1 (resize+grayscale+CLAHE) vs V2 (V1+median ksize 3); satu langkah beda, fitur GLCM 3 jarak + LBP uniform, SVM RBF C=10",
+  "fold": "GroupKFold 5 by grup klaster, identik dengan eksperimen K0 vs K1",
+  "rekap": [
+    {
+      "varian": "V1_tanpa_median",
+      "akurasi": 0.7804,
+      "macro_f1": 0.7797
+    },
+    {
+      "varian": "V2_dengan_median",
+      "akurasi": 0.774,
+      "macro_f1": 0.7735
+    }
+  ],
+  "mcnemar": {
+    "v1_benar_v2_benar": 2931,
+    "v1_benar_saja": 229,
+    "v2_benar_saja": 203,
+    "keduanya_salah": 686,
+    "statistic": 1.45,
+    "p": 0.22904866943021432,
+    "signifikan_005": false
+  }
+}

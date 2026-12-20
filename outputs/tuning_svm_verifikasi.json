@@ -1,0 +1,27 @@
+{
+  "fold": "GroupKFold 5 by grup, sama dengan eksperimen utama",
+  "kandidat": {
+    "C10": {
+      "akurasi": 0.7804,
+      "macro_f1": 0.7797
+    },
+    "C100": {
+      "akurasi": 0.7886,
+      "macro_f1": 0.7887
+    }
+  },
+  "mcnemar": {
+    "tabel": [
+      [
+        3040,
+        120
+      ],
+      [
+        153,
+        736
+      ]
+    ],
+    "p": 0.0527785883914334
+  },
+  "kesimpulan": "C=100 gamma=scale dipakai untuk model final"
+}

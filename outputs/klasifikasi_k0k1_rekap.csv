@@ -1,0 +1,5 @@
+model,kondisi,akurasi,macro_f1
+svm,K0,0.7804,0.7797
+svm,K1,0.7404,0.737
+knn,K0,0.7414,0.7392
+knn,K1,0.6762,0.6704
